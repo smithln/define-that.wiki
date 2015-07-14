@@ -5,6 +5,7 @@ Define That is a tool to help junior developers understand complex tech definiti
 ## Developers
 
 Chloe Lee
+
 Lauren Smith
 
 ## Site Build

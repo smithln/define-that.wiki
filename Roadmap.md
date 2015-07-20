@@ -21,4 +21,5 @@ doo doo doo... Github pages? We could make this an organization so that it gets 
 - Add Sass
 - Add compiler
 - Decide on MVP functionality
+- List of definitions + explainers
 - Lots o'stuff
